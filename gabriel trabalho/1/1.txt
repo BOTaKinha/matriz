@@ -1,0 +1,1 @@
+O código pede para o usuário preencher uma matriz 3x3 com números, garantindo que só valores válidos sejam aceitos. Depois, ele soma os números da diagonal principal e mostra o resultado na tela.

@@ -1,0 +1,1 @@
+O código cria uma matriz com 20 elementos preenchidos pelo usuário. Depois, ele pede para o usuário escolher uma linha e soma todos os valores dessa linha, mostrando o resultado na tela. Em seguida, pede uma coluna e faz a subtração dos valores dessa coluna, exibindo também o resultado com alert.

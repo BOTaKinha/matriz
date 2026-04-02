@@ -1,0 +1,1 @@
+O código cria duas matrizes 2x2 e pede para o usuário preencher os valores. Depois, ele soma os números de cada posição correspondente das duas matrizes (linha com linha, coluna com coluna) e guarda o resultado em uma terceira matriz. No final, ele mostra essa nova matriz com os valores somados.

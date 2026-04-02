@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script> 
+// Criar matriz (4x5 = 20 elementos)
+let matriz = [];
+
+// Preenchendo a matriz
+for (let i = 0; i < 4; i++) {
+  matriz[i] = [];
+
+  for (let j = 0; j < 5; j++) {
+    let valor;
+
+    do {
+      valor = prompt(`Digite o valor para [${i}][${j}]:`);
+    } while (isNaN(valor) || valor === "");
+
+    matriz[i][j] = Number(valor);
+  }
+}
+
+// Escolher linha para soma
+let linha = prompt("Digite o número da linha (0 a 3):");
+linha = Number(linha);
+
+let soma = 0;
+for (let j = 0; j < 5; j++) {
+  soma += matriz[linha][j];
+}
+
+alert("Soma da linha: " + soma);
+
+// Escolher coluna para subtração
+let coluna = prompt("Digite o número da coluna (0 a 4):");
+coluna = Number(coluna);
+
+let subtracao = matriz[0][coluna];
+
+for (let i = 1; i < 4; i++) {
+  subtracao -= matriz[i][coluna];
+}
+
+alert("Subtração da coluna: " + subtracao); 
+    </script>
+</body>
+</html>

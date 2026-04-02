@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script> 
+function somaDiagonal(matriz) {
+  let soma = 0;
+  for (let i = 0; i < matriz.length; i++) {
+    soma += matriz[i][i];
+  }
+  return soma;
+}
+let matriz = [];
+for (let i = 0; i < 3; i++) {
+  matriz[i] = [];
+
+  for (let j = 0; j < 3; j++) {
+    let valor;
+    do {
+      valor = prompt(`Digite o valor para [${i}][${j}]:`);
+    } while (isNaN(valor) || valor === "");
+    matriz[i][j] = Number(valor);
+  }
+}
+let resultado = somaDiagonal(matriz);
+alert("Soma da diagonal principal: " + resultado);
+    </script>
+</body>
+</html>
